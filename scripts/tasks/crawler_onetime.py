@@ -43,7 +43,7 @@ R2_ACCESS_KEY_ID = os.getenv("R2_ACCESS_KEY_ID", "")
 R2_SECRET_ACCESS_KEY = os.getenv("R2_SECRET_ACCESS_KEY", "")
 R2_BUCKET_NAME = os.getenv("R2_BUCKET_NAME", "image")
 R2_ACCOUNT_ID = os.getenv("CF_ACCOUNT_ID", "")
-R2_DOMAIN = os.getenv("IMAGE_BASE_URL", "https://img.dawei666.xyz")
+R2_DOMAIN = os.getenv("IMAGE_BASE_URL", "https://img.dawei666.asia")
 
 UA_LIST = [
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36",

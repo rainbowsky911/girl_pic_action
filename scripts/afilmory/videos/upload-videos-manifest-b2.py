@@ -3,7 +3,7 @@
 上传 videos-b2.json 到 Backblaze B2
 
 清单上传到 {B2_PREFIX}/videos.json，访问地址：
-  https://b2.dawei666.xyz/life/videos.json
+  https://b2.dawei666.asia/life/videos.json
 
 B2 与 R2 是两个独立桶，key 不冲突。前端切换视频源 = 改 CDN_DOMAIN。
 """

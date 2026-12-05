@@ -12,7 +12,7 @@ B2 视频压缩脚本（双版本模式）
 - 多线程：--workers 并发（默认 2，每路 ffmpeg 线程数 = CPU核数/并发数，避免超额订阅）
 
 为什么不用 CDN URL 探测码率：CI（GitHub Actions）里 ffmpeg 访问不了
-b2.dawei666.xyz（Cloudflare Worker 代理对 ffmpeg 的 range/GET 不可达），
+b2.dawei666.asia（Cloudflare Worker 代理对 ffmpeg 的 range/GET 不可达），
 导致 `ffmpeg -i <cdn_url>` 拿不到码率。改为 boto3 直连 B2（带凭证，可靠）下载后
 本地探测，彻底绕开 CDN 可达性问题；下载的文件压缩时复用，不浪费。
 """

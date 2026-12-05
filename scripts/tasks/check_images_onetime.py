@@ -24,7 +24,7 @@ logger = logging.getLogger("check_images")
 BATCH_SIZE = int(sys.argv[1]) if len(sys.argv) > 1 else 300
 CHECK_API_URL = os.getenv("CHECK_API_URL", "")
 API_TOKEN = os.getenv("CHECK_API_TOKEN", "")
-IMAGE_BASE_URL = os.getenv("IMAGE_BASE_URL", "https://img.dawei666.xyz")
+IMAGE_BASE_URL = os.getenv("IMAGE_BASE_URL", "https://img.dawei666.asia")
 
 import random
 

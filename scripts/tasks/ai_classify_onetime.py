@@ -23,7 +23,7 @@ logger = logging.getLogger("ai_classify")
 
 ZHIPU_API_URL = "https://open.bigmodel.cn/api/paas/v4/chat/completions"
 ZHIPU_API_KEY = os.getenv("ZHIPU_API_KEY", "")
-IMAGE_BASE_URL = os.getenv("IMAGE_BASE_URL", "https://img.dawei666.xyz")
+IMAGE_BASE_URL = os.getenv("IMAGE_BASE_URL", "https://img.dawei666.asia")
 MAX_IMAGES = int(sys.argv[1]) if len(sys.argv) > 1 else 200
 SLEEP = 5
 
